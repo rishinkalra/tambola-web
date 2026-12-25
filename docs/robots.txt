@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tambola.rishinkalra.com/sitemap.xml
